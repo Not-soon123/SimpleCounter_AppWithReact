@@ -49,3 +49,11 @@
     transform: scale(1.05);
     opacity: 0.9;
 }
+
+footer{
+    margin-top: 2rem;
+    text-align: center;
+    color: #777;
+    font-size: 0.9rem;
+    text-align: bottom;
+}

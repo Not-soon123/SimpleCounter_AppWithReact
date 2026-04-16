@@ -18,9 +18,11 @@ function Counter(){
 
                 <button onClick={() => setcount(count + 1)} className="btn increment">+</button>
 
+                
             </div>
         </div>
-      
+      <footer><p>&copy; {new Date().getFullYear()} Made by Natan. All rights reserved.</p></footer>
+
     </div>)
 }
 
