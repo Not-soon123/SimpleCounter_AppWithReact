@@ -2,13 +2,17 @@ import { useState } from "react";
 import './counter.css';
 
 function Counter(){
-   const [count, setcount] = useState(0);
+   const [count, setcount] = useState("0");
 
   return(
      <div>
         <div className="counter-container">
             <h1>Counter-App</h1>
-            <div className="count-display">{count}</div>
+            {/*<div className="count-display">{count}</div>*/}
+            <input className="count-display" 
+            type="Text" 
+            value={count}
+            onChange={(e)=> setcount(Number(e.target.value))} />
 
             {/* Button group for increment, reset, and decrement actions */}
             
